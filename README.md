@@ -28,3 +28,8 @@ Download metrics:
 ```bash
 python -m venik.api metrics <run-id> > metrics.yaml
 ```
+
+Compare parameters from two runs in a colored unified diff:
+```bash
+python -m venik.api diff <first-run-id> <second-run-id>
+```
